@@ -43,5 +43,13 @@ http.interceptors.response.use((response)=> {
 })
 
 export { http }
+```
+
+登录-redux管理token-编写样板代码
 
 ```
+npm i react-redux @reduxjs/toolkit
+```
+
+
+实现token 异步获取
